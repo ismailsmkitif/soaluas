@@ -1,0 +1,5 @@
+# Cegah akses HTTP langsung ke file sensitif jika ditaruh di DocumentRoot
+<FilesMatch "^\.env|\.sql$">
+    Require all denied
+</FilesMatch>
+
